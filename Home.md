@@ -20,7 +20,12 @@ entities: {
     }
   },
   prices: {
-    
+    1: {
+      open: 10000,
+      close: 10100,
+      high: 10250,
+      low: 9950
+    }
   }
 }
 }
