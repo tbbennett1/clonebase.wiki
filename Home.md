@@ -15,13 +15,12 @@ entities: {
     1: {
       id: 1,
       name: 'BTC',
-      ,
-    },
-    2: {
-      id: 2,
-      title: 'post 2',
-      authorId: 3,
+      market_cap: 180000000000,
+      description: 'Worlds first crypto'
     }
+  },
+  prices: {
+    
   }
 }
 }
