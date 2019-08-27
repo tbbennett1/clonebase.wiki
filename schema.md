@@ -34,8 +34,8 @@ column name     | data type | details
 column name | data type | details
 ------------|-----------|---------
 `id` | integer | not null, primary key
-`coins' | string | not null, unique
 `amount_USD` | float | not null
+`coin_id` | string | not null, unique
 `user_id` | integer | not null, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
