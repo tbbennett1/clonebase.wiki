@@ -1,2 +1,3 @@
 Welcome to the clonebase wiki!
-* [schema](schema)
+* [Schema](Schema)
+* [Sample State](Sample State)
