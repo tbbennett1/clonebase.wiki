@@ -1,24 +1,27 @@
-## `users`
+## `Users`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `email  `      | string    | not null, indexed, unique
+`first_name` | string | not null
+`last_name` | string | not null
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-## `coins`
+## `Coins`
 column name     | data type | details
 ----------------|-----------|---------------
 `id` | integer | not null, primary key
+`symbol` | char(3) | not null
 `name` | string | not null
 `market_cap` | float | not null
 `description` | text | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-## `prices`
+## `Prices`
 column name     | data type | details
 ----------------|-----------|---------------
 `coin_id` | integer | not null, primary key
@@ -30,11 +33,20 @@ column name     | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-## `portfolio`
+## `Portfolio`
 column name | data type | details
 ------------|-----------|---------
 `id` | integer | not null, primary key
-`amount_USD` | float | not null
+`total_value_USD` | float | not null
+`coin_id` | string | not null, foreign key
+`user_id` | integer | not null, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+## `Following`
+column name | data type | details
+------------|-----------|---------
+`id` | integer | not null, primary key
 `coin_id` | string | not null, foreign key
 `user_id` | integer | not null, foreign key
 `created_at` | datetime | not null
