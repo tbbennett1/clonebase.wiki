@@ -47,8 +47,16 @@ column name | data type | details
 ------------|-----------|---------
 `id` | integer | not null, primary key
 `total_value_USD` | float | not null
-`coin_id` | string | not null, foreign key
 `user_id` | integer | not null, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+## `Portfolio-Coins`
+column name | data type | details
+------------|-----------|---------
+`id` | integer | not null, primary key
+`coin_id` | string | not null, foreign key
+`portfolio_id` | integer | not null, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
@@ -56,7 +64,15 @@ column name | data type | details
 column name | data type | details
 ------------|-----------|---------
 `id` | integer | not null, primary key
-`coin_id` | string | not null, foreign key
 `user_id` | integer | not null, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+## `Following-Coins`
+column name | data type | details
+------------|-----------|---------
+`id` | integer | not null, primary key
+`user_id` | integer | not null, foreign key
+`following_id` | integer | not null, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
