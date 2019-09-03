@@ -13,7 +13,6 @@
 ### coins
 * GET /api/coins - returns all coins
 * GET /api/coins/:id - returns single coin
-* POST /api/coins - adds a coin to database
 ### portfolio_coins
 * GET /api/portfolio_coins - returns all portfolio coins for loggedIn user
 * GET /api/portfolio_coins/:id - returns single portfolio coin
