@@ -5,7 +5,7 @@ column name     | data type | details
 `email  `      | string    | not null, indexed, unique
 `first_name` | string | not null
 `last_name` | string | not null
-`state` | char(2) | not null
+`state` | string | not null
 `dob` | date  | optional
 `address` | string | optional
 `country` | string  | optional
